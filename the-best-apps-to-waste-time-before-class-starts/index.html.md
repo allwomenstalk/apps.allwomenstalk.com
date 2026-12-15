@@ -1,5 +1,5 @@
 ---
-title: "Best Apps for Those Who Want to Waste Time ⏰⏱ before (or during ) Class ..."
+title: "Best Apps for Those Who Want to Waste Time before (or during ) Class ..."
 description: "Cute or Not; Cube Jump; Agar.io; Unseen; Puzzle 11"
 url: "https://apps.allwomenstalk.com/the-best-apps-to-waste-time-before-class-starts/"
 category: "apps"

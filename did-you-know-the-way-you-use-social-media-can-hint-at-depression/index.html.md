@@ -1,12 +1,12 @@
 ---
-title: "Did You Know 🤔 the Way You Use Social Media Can Hint 🤫 at Depression ?"
+title: "Did You Know the Way You Use Social Media Can Hint at Depression ?"
 description: "FOMO; Addicted to Social Media; Over-reactions; Solo Game"
 url: "https://apps.allwomenstalk.com/did-you-know-the-way-you-use-social-media-can-hint-at-depression/"
 category: "apps"
 last_updated: "2026-12-15"
 ---
 
-# Did You Know 🤔 the Way You Use Social Media Can Hint 🤫 at Depression ?
+# Did You Know the Way You Use Social Media Can Hint at Depression ?
 
 We read so many things about how social media affects us and it is so difficult to know what is true, what is relevant, and what is just scaremongering and hocus pocus. When you read about the **negative impacts of social media on your life** or other **ways social media is bad for you**, you have to be careful and consider if the “warning” is relevant to you and your situation.
 

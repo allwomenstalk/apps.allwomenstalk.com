@@ -1,5 +1,5 @@
 ---
-title: "9 Hidden Facebook Features All 20-smth Should Know 🤔 ..."
+title: "9 Hidden Facebook Features All 20-smth Should Know ..."
 description: "You Can Low Key Unfriend Someone; You Can save Posts for Later; You Can Log out of Your Account Remotely; You Can Use Dropbox Support to Share Large Files"
 url: "https://apps.allwomenstalk.com/hidden-facebook-features-all-20-smth-should-know/"
 category: "apps"

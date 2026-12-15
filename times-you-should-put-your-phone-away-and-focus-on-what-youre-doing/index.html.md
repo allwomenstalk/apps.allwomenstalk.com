@@ -1,12 +1,12 @@
 ---
-title: "5 Times ⏰ You Should Put Your Phone Away and Focus on What You're Doing ..."
+title: "5 Times You Should Put Your Phone Away and Focus on What You're Doing ..."
 description: "Mealtimes; Loud Headphones on Public Transport; When You Should Be Listening; Walking; Social Events"
 url: "https://apps.allwomenstalk.com/times-you-should-put-your-phone-away-and-focus-on-what-youre-doing/"
 category: "apps"
 last_updated: "2026-12-15"
 ---
 
-# 5 Times ⏰ You Should Put Your Phone Away and Focus on What You're Doing ...
+# 5 Times You Should Put Your Phone Away and Focus on What You're Doing ...
 
 Hey, listen, I get it, it’s 2018 and the technology that we all have just in our back pockets in the form of our smartphones is beyond anything that any of us could have imagined twenty years ago! More and more of our lives are spent looking at our phones rather than looking at the real world, and while I’m not going to be one of those fuddy-duddies who tells you that we need to go back to the olden days, there’s no denying that society might be a little better off if we laid down some ground rules. Here are five **times when you should put your phone away and focus on what you’re doing**.
 

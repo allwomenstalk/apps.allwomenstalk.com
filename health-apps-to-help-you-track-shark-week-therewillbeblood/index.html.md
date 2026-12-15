@@ -1,12 +1,12 @@
 ---
-title: "7 Health Apps That Will Help You Track Your Period for Girls Unsure of Aunt Flo's Visits 🤔 ..."
+title: "7 Health Apps That Will Help You Track Your Period for Girls Unsure of Aunt Flo's Visits ..."
 description: "Spot on; My Moontime; Clue; Glow; My Cycles"
 url: "https://apps.allwomenstalk.com/health-apps-to-help-you-track-shark-week-therewillbeblood/"
 category: "apps"
 last_updated: "2026-12-15"
 ---
 
-# 7 Health Apps That Will Help You Track Your Period for Girls Unsure of Aunt Flo's Visits 🤔 ...
+# 7 Health Apps That Will Help You Track Your Period for Girls Unsure of Aunt Flo's Visits ...
 
 There are plenty of fun surprises in life, but having shark week sneak up on you is not one of them. If you haven't started using one yet, why not try a health app that tracks your period and warns you when it's getting close (hey, sweetie, maybe don't wear the white capris today!)? Here are a few period tracking apps you might want to try.
 

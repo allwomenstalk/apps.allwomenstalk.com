@@ -1,5 +1,5 @@
 ---
-title: "How to Play Pokemon Go - Your Complete Guide 🤓 ..."
+title: "How to Play Pokemon Go - Your Complete Guide ..."
 description: "PokeVision.com; Pokemon Type Chart; Pokemon Hatching Chart; PogoToolkit.com; TheSilphRoad.com"
 url: "https://apps.allwomenstalk.com/heres-your-pokemon-go-resource-pack/"
 category: "apps"
