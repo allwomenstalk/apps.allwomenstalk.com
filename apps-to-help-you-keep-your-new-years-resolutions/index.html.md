@@ -168,16 +168,16 @@ What New Year’s resolutions are you making? Have you found apps to help?
 
 ## Related Posts
 
-- [free relationship advice app](https://apps.allwomenstalk.com/these-apps-might-just-save-your-relationship/)
 - [apps to help get pregnant](https://apps.allwomenstalk.com/want-to-get-pregnant-these-apps-will-help/)
-- [shopping app like wish](https://apps.allwomenstalk.com/easily-enable-your-shopping-addiction-with-these-fab-apps/)
 - [visual budget android](https://apps.allwomenstalk.com/apps-to-help-you-achieve-your-new-years-financial-resolutions/)
-- [organize your life app](https://apps.allwomenstalk.com/amazing-life-organizing-apps-that-will-give-you-full-control-of-your-life/)
+- [shopping app like wish](https://apps.allwomenstalk.com/easily-enable-your-shopping-addiction-with-these-fab-apps/)
 - [journal online diary](https://lifestyle.allwomenstalk.com/websites-you-can-use-to-keep-a-diary/)
 - [meet new female friends](https://apps.allwomenstalk.com/the-tinder-app-for-finding-new-female-friends/)
-- [fitstar personal trainer](https://apps.allwomenstalk.com/apps-that-turn-your-phone-into-a-personal-trainer/)
-- [popular apps in 2014](https://apps.allwomenstalk.com/what-were-the-most-popular-apps-of/)
+- [organize your life app](https://apps.allwomenstalk.com/amazing-life-organizing-apps-that-will-give-you-full-control-of-your-life/)
 - [groove book app](https://apps.allwomenstalk.com/apps-to-get-your-fave-photos-off-your-phone-and-into-print/)
+- [popular apps in 2014](https://apps.allwomenstalk.com/what-were-the-most-popular-apps-of/)
+- [free relationship advice app](https://apps.allwomenstalk.com/these-apps-might-just-save-your-relationship/)
+- [fitstar personal trainer](https://apps.allwomenstalk.com/apps-that-turn-your-phone-into-a-personal-trainer/)
 - [9 Classic New Years Resolutions You Should Conside...](https://lifestyle.allwomenstalk.com/classic-new-years-resolutions-you-should-consider/)
 - [13 Fashion Resolutions for the New Year ...](https://fashion.allwomenstalk.com/fashion-resolutions-for-the-new-year/)
 

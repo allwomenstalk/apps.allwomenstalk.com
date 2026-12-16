@@ -56,14 +56,14 @@ Have you played Pokemon Go yet? What happens when you play?
 
 ## Related Posts
 
+- [things to do on rest days](https://fitness.allwomenstalk.com/fab-things-to-do-to-make-the-most-of-rest-days/)
+- [date for christmas party](https://love.allwomenstalk.com/how-to-get-a-date-for-a-christmas-party/)
+- [what to put in a easter basket](https://parenting.allwomenstalk.com/fun-things-to-put-in-your-childrens-easter-baskets-2/)
+- [capture the magic](https://lifestyle.allwomenstalk.com/fun-and-easy-ways-to-capture-the-magic-of-the-holidays/)
+- [fun games on thanksgiving](https://lifestyle.allwomenstalk.com/fun-thanksgiving-games-to-get-you-moving-after-your-thanksgiving-feast/)
 - [bachelorette party girls](https://wedding.allwomenstalk.com/alternatives-to-a-bachelorette-party-for-girls-who-want-to-shake-things-up/)
 - [graduation cookout ideas](https://diy.allwomenstalk.com/grad-party-ideas-thatll-have-your-party-the-event-of-the-season/)
 - [what to do before christmas](https://lifestyle.allwomenstalk.com/things-to-do-before-christmas-so-your-holidays-dont-suck/)
-- [things to do on rest days](https://fitness.allwomenstalk.com/fab-things-to-do-to-make-the-most-of-rest-days/)
-- [fun games on thanksgiving](https://lifestyle.allwomenstalk.com/fun-thanksgiving-games-to-get-you-moving-after-your-thanksgiving-feast/)
-- [capture the magic](https://lifestyle.allwomenstalk.com/fun-and-easy-ways-to-capture-the-magic-of-the-holidays/)
-- [date for christmas party](https://love.allwomenstalk.com/how-to-get-a-date-for-a-christmas-party/)
-- [what to put in a easter basket](https://parenting.allwomenstalk.com/fun-things-to-put-in-your-childrens-easter-baskets-2/)
 - [cerebral hobby](https://lifestyle.allwomenstalk.com/excellent-hobbies-to-have-that-develop-the-brain/)
 - [participation lineup for 2023 byron bay bluesfest](https://travel.allwomenstalk.com/the-best-festivals-for-your-calendar-for-girls-who-want-to-have-fun/)
 - [7 Reasons to Play Sports ...](https://allwomenstalk.com/7-reasons-to-play-sports/)

@@ -42,16 +42,16 @@ Do you have any of these types of friends on Facebook? Which of these are your p
 
 ## Related Posts
 
-- [riche stylo amour](https://love.allwomenstalk.com/dont-mistake-these-things-for-love/)
 - [things to consider cheating](https://love.allwomenstalk.com/these-things-arent-actually-considered-cheating/)
-- [awkward first date](https://love.allwomenstalk.com/awkward-first-date-moments-you-hope-to-avoid/)
-- [if couples were 100% honest](https://love.allwomenstalk.com/times-you-shouldnt-be-100-honest-with-him/)
-- [worst first date spots](https://love.allwomenstalk.com/the-absolute-worst-places-for-a-first-date/)
 - [fremenies](https://inspiration.allwomenstalk.com/things-women-should-never-apologize-for/)
-- [don't let him in](https://love.allwomenstalk.com/dont-let-him-in-your-pants-if-he-does-these-things/)
-- [taking naps with contacts](https://lifestyle.allwomenstalk.com/never-do-these-things-while-wearing-contacts/)
+- [riche stylo amour](https://love.allwomenstalk.com/dont-mistake-these-things-for-love/)
+- [if couples were 100% honest](https://love.allwomenstalk.com/times-you-shouldnt-be-100-honest-with-him/)
 - [7 Things You Should Never Ever do before Sex ...](https://love.allwomenstalk.com/things-you-should-never-ever-do-before-sex/)
 - [shouldbesociallyacceptable](https://lifestyle.allwomenstalk.com/things-that-should-be-socially-acceptable/)
+- [worst first date spots](https://love.allwomenstalk.com/the-absolute-worst-places-for-a-first-date/)
+- [awkward first date](https://love.allwomenstalk.com/awkward-first-date-moments-you-hope-to-avoid/)
+- [don't let him in](https://love.allwomenstalk.com/dont-let-him-in-your-pants-if-he-does-these-things/)
+- [taking naps with contacts](https://lifestyle.allwomenstalk.com/never-do-these-things-while-wearing-contacts/)
 - [7 Fun Reasons to Get Facebook ...](https://allwomenstalk.com/7-fun-reasons-to-get-facebook/)
 - [Friendship 101: 7 Things to Avoid ...](https://allwomenstalk.com/friendship-101-7-things-to-avoid/)
 

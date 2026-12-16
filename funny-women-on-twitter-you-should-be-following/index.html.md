@@ -56,15 +56,15 @@ Which funny women should I follow on Twitter? Do you follow any of these women o
 
 ## Related Posts
 
-- [levina teerlinc artwork](https://lifestyle.allwomenstalk.com/women-artists-who-deserve-more-acclaim/)
 - [independent woman movie](https://movies.allwomenstalk.com/movies-about-independent-women-thatll-inspire-you/)
 - [emily ratajkowski israel](https://celebs.allwomenstalk.com/these-women-put-the-super-in-supermodel/)
-- [female singers 2014](https://music.allwomenstalk.com/the-most-streamed-female-artists-on-spotify-in/)
+- [levina teerlinc artwork](https://lifestyle.allwomenstalk.com/women-artists-who-deserve-more-acclaim/)
 - [vintage ads women](https://funny.allwomenstalk.com/shockingly-sexist-vintage-ads-youve-got-to-see-to-believe/)
-- [womens black denim dress](https://fashion.allwomenstalk.com/women-rocking-the-denim-dress/)
-- [take the money and run banksy](https://lifestyle.allwomenstalk.com/women-street-artists-who-give-banksy-a-run-for-his-money/)
+- [female singers 2014](https://music.allwomenstalk.com/the-most-streamed-female-artists-on-spotify-in/)
 - [movies about goddesses](https://lifestyle.allwomenstalk.com/badass-ancient-goddesses-tougher-than-angelina-jolies-movie-characters/)
+- [take the money and run banksy](https://lifestyle.allwomenstalk.com/women-street-artists-who-give-banksy-a-run-for-his-money/)
 - [inspirational fictional characters](https://inspiration.allwomenstalk.com/fictional-female-characters-to-gain-inspiration-from/)
+- [womens black denim dress](https://fashion.allwomenstalk.com/women-rocking-the-denim-dress/)
 - [feminist zines](https://lifestyle.allwomenstalk.com/feminst-zines-you-need-to-check-out/)
 - [5 Great Women to Admire...](https://allwomenstalk.com/5-great-women-to-admire/)
 - [7 Extraordinary Women Who Changed the World ...](https://celebs.allwomenstalk.com/extraordinary-women-who-changed-the-world/)

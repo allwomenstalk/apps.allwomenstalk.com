@@ -68,16 +68,16 @@ Taking and editing pictures can be a lot of fun if you've got the right equipmen
 
 ## Related Posts
 
-- [what can i do on my phone](https://lifestyle.allwomenstalk.com/vitally-important-things-to-do-with-your-cell-phone/)
+- [discovr app](https://apps.allwomenstalk.com/helpful-music-apps-to-try-out/)
+- [movie list apps](https://apps.allwomenstalk.com/awesome-apps-for-movie-lovers/)
+- [best apps for outfit inspiration](https://apps.allwomenstalk.com/great-apps-every-fashion-lover-needs/)
+- [best fun apps for girls](https://apps.allwomenstalk.com/best-apps-every-teenage-girl-should-have/)
 - [magazine for mobile](https://apps.allwomenstalk.com/magazines-with-mobile-apps-youll-love/)
 - [apps for preschoolers](https://apps.allwomenstalk.com/apps-for-preschoolers-that-you-will-gladly-approve-of/)
-- [netflicks canada](https://apps.allwomenstalk.com/tv-channels-you-can-stream-right-on-your-smartphone/)
-- [best fun apps for girls](https://apps.allwomenstalk.com/best-apps-every-teenage-girl-should-have/)
 - [handy password manager](https://apps.allwomenstalk.com/password-managers-for-smart-phones/)
-- [discovr app](https://apps.allwomenstalk.com/helpful-music-apps-to-try-out/)
-- [best apps for outfit inspiration](https://apps.allwomenstalk.com/great-apps-every-fashion-lover-needs/)
-- [movie list apps](https://apps.allwomenstalk.com/awesome-apps-for-movie-lovers/)
 - [fundating](https://apps.allwomenstalk.com/fun-dating-apps-you-should-download/)
+- [what can i do on my phone](https://lifestyle.allwomenstalk.com/vitally-important-things-to-do-with-your-cell-phone/)
+- [netflicks canada](https://apps.allwomenstalk.com/tv-channels-you-can-stream-right-on-your-smartphone/)
 - [7 Ways to Take Great Photos While Traveling ...](https://travel.allwomenstalk.com/ways-to-take-great-photos-while-traveling/)
 - [7 Portrait Photography Tips for Beginners ...](https://allwomenstalk.com/portrait-photography-tips-for-beginners/)
 
