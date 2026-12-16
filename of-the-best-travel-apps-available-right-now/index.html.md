@@ -3,7 +3,7 @@ title: "7 of the Best Travel Apps Available Right Now ..."
 description: "Urbanspoon; HotelTonight; Jetsetter Hotel and Travel Deals; TripIt; Triposo"
 url: "https://apps.allwomenstalk.com/of-the-best-travel-apps-available-right-now/"
 category: "apps"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # 7 of the Best Travel Apps Available Right Now ...
