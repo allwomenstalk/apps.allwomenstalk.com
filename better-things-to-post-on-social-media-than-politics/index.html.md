@@ -1,12 +1,12 @@
 ---
-title: "5 Better Things to Post on Social Media than Politics ..."
-description: "Post a Picture of Something Beautiful like a Flower, a Person, or View; Why Not Post a Link to a Great Song?"
+title: "5 Better Things to Post on Social Media than Politics"
+description: "There are better things to post on social media than politics. A strange thing happened when Donald Trump started his run for office."
 url: "https://apps.allwomenstalk.com/better-things-to-post-on-social-media-than-politics/"
 category: "apps"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 5 Better Things to Post on Social Media than Politics ...
+# 5 Better Things to Post on Social Media than Politics
 
 There are **better things to post on social media than politics.** A strange thing happened when Donald Trump started his run for office. Everyone became political. Everyone. The media could not have asked for a more divisive character to enter the scene. People tune in to hear what he tweets daily. Social Media has been filled with memes about him for years now.
 
@@ -40,18 +40,18 @@ So there let’s have a politics-free day, week or month and start posting posit
 
 ## Related Posts
 
-- [5 Funny Posts to Blogstalk...](https://allwomenstalk.com/5-funny-posts-to-blogstalk/)
-- [5 Beauty Posts to BlogStalk ...](https://allwomenstalk.com/5-beauty-posts-to-blogstalk/)
-- [5 Happy Posts to BlogStalk...](https://allwomenstalk.com/5-happy-posts-to-blogstalk/)
-- [5 Thought-Provoking Posts to BlogStalk...](https://allwomenstalk.com/5-thought-provoking-posts-to-blogstalk/)
-- [5 Beauty Posts to BlogStalk ...](https://allwomenstalk.com/5-beauty-posts-to-blogstalk-2/)
-- [5 Weird Posts to BlogStalk...](https://allwomenstalk.com/5-weird-posts-to-blogstalk/)
-- [5 Thought-Provoking Posts to BlogStalk...](https://allwomenstalk.com/5-thought-provoking-posts-to-blogstalk-2/)
-- [5 Fit Posts to BlogStalk ...](https://allwomenstalk.com/5-fit-posts-to-blogstalk/)
-- [7 Things You Shouldn't do on Facebook ...](https://allwomenstalk.com/7-things-you-shouldnt-do-on-facebook/)
-- [5 Useful Things You Need to Know ...](https://allwomenstalk.com/5-useful-things-you-need-to-know/)
-- [7 Things NEVER to Post on Facebook ...](https://allwomenstalk.com/7-things-never-to-post-on-facebook/)
-- [5 Things I Wish People Wouldn't do on Facebook ...](https://allwomenstalk.com/5-things-i-wish-people-wouldnt-do-on-facebook/)
+- [5 Funny Posts to Blogstalk](https://allwomenstalk.com/5-funny-posts-to-blogstalk/)
+- [5 Beauty Posts to BlogStalk](https://allwomenstalk.com/5-beauty-posts-to-blogstalk/)
+- [5 Happy Posts to BlogStalk](https://allwomenstalk.com/5-happy-posts-to-blogstalk/)
+- [5 Thought-Provoking Posts to BlogStalk](https://allwomenstalk.com/5-thought-provoking-posts-to-blogstalk/)
+- [5 Beauty Posts to BlogStalk](https://allwomenstalk.com/5-beauty-posts-to-blogstalk-2/)
+- [5 Weird Posts to BlogStalk](https://allwomenstalk.com/5-weird-posts-to-blogstalk/)
+- [5 Thought-Provoking Posts to BlogStalk](https://allwomenstalk.com/5-thought-provoking-posts-to-blogstalk-2/)
+- [5 Fit Posts to BlogStalk](https://allwomenstalk.com/5-fit-posts-to-blogstalk/)
+- [7 Things You Shouldn't do on Facebook](https://allwomenstalk.com/7-things-you-shouldnt-do-on-facebook/)
+- [5 Useful Things You Need to Know](https://allwomenstalk.com/5-useful-things-you-need-to-know/)
+- [7 Things NEVER to Post on Facebook](https://allwomenstalk.com/7-things-never-to-post-on-facebook/)
+- [5 Things I Wish People Wouldn't do on Facebook](https://allwomenstalk.com/5-things-i-wish-people-wouldnt-do-on-facebook/)
 
 ## Site Information
 

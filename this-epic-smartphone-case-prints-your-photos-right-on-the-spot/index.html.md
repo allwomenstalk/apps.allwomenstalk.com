@@ -1,12 +1,12 @@
 ---
-title: "This Epic SmartPhone Case Prints Your Photos Right on the Spot ..."
-description: "No, you're not dreaming. Yes, you did read that right. The Prynt case turns your phone into a polaroid camera by allowing you to snap a photo and then…"
+title: "This Epic SmartPhone Case Prints Your Photos Right on the Spot"
+description: "No, you're not dreaming. Yes, you did read that right."
 url: "https://apps.allwomenstalk.com/this-epic-smartphone-case-prints-your-photos-right-on-the-spot/"
 category: "apps"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# This Epic SmartPhone Case Prints Your Photos Right on the Spot ...
+# This Epic SmartPhone Case Prints Your Photos Right on the Spot
 
 No, you're not dreaming. Yes, you did read that right. The Prynt case turns your phone into a polaroid camera by allowing you to snap a photo and then instantly print it! The co-founders of the case chatted with [techcrunch.com](https://techcrunch.com/2014/11/13/the-prynt-case-turns-your-smartphone-into-a-polaroid-camera/) about the prototype and, if we're being honest, I CAN'T WAIT FOR THIS.
 
@@ -20,18 +20,18 @@ So, what do you think of the Prynt case? Do you think it'll be as legendary as i
 
 ## Related Posts
 
-- [8 Futurist Predictions of Advanced Tech for the Fa...](https://lifestyle.allwomenstalk.com/futurist-predictions-of-advanced-tech-for-the-far-away-future/)
-- [Here Are the Most Popular Google Searches of 2014 ...](https://lifestyle.allwomenstalk.com/here-are-the-most-popular-google-searches-of-did-you-look-these-up/)
-- [7 Items to Buy in the Post-Christmas Sales ...](https://money.allwomenstalk.com/post-christmas-sales-to-take-advantage-of/)
-- [7 Reasons to Get Retro and Buy an Instant Film Cam...](https://lifestyle.allwomenstalk.com/reasons-to-get-retro-and-buy-an-instant-film-camera/)
-- [26 Co-Ordinates You're Sure to Go Crazy for ...](https://fashion.allwomenstalk.com/co-ordinates-youre-sure-to-go-crazy-for/)
-- [7 Classic Pieces Worth the Splurge ...](https://fashion.allwomenstalk.com/classic-pieces-worth-the-splurge/)
-- [7 Forgotten Sustainable Energy Technologies That M...](https://lifestyle.allwomenstalk.com/forgotten-sustainable-energy-technologies-that-might-actually-work/)
+- [Here Are the Most Popular Google Searches of 2014 - Did You Look These up?](https://lifestyle.allwomenstalk.com/here-are-the-most-popular-google-searches-of-did-you-look-these-up/)
+- [7 Classic Pieces Worth the Splurge](https://fashion.allwomenstalk.com/classic-pieces-worth-the-splurge/)
+- [7 Items to Buy in the Post-Christmas Sales](https://money.allwomenstalk.com/post-christmas-sales-to-take-advantage-of/)
 - [best bargain websites](https://money.allwomenstalk.com/discount-websites-for-scoring-hot-deals/)
-- [First-Rate Stores with Fashionable Tech Accessorie...](https://fashion.allwomenstalk.com/stores-to-find-fashionable-tech-accessories/)
+- [7 Forgotten Sustainable Energy Technologies That Might Actually Work](https://lifestyle.allwomenstalk.com/forgotten-sustainable-energy-technologies-that-might-actually-work/)
+- [First-Rate Stores with Fashionable Tech Accessories](https://fashion.allwomenstalk.com/stores-to-find-fashionable-tech-accessories/)
 - [future tech innovations](https://health.allwomenstalk.com/lifesaving-future-tech-innovations/)
-- [Wii-like Cellphones Debut in Japan ...](https://allwomenstalk.com/wii-like-cellphones-debut-in-japan/)
-- [Affordable Mother's Day Gifts for Tech Savvy Moms ...](https://allwomenstalk.com/affordable-mothers-day-gifts-for-tech-savvy-moms/)
+- [8 Futurist Predictions of Advanced Tech for the Far Away Future](https://lifestyle.allwomenstalk.com/futurist-predictions-of-advanced-tech-for-the-far-away-future/)
+- [26 Co-Ordinates You're Sure to Go Crazy for](https://fashion.allwomenstalk.com/co-ordinates-youre-sure-to-go-crazy-for/)
+- [7 Reasons to Get Retro and Buy an Instant Film Camera](https://lifestyle.allwomenstalk.com/reasons-to-get-retro-and-buy-an-instant-film-camera/)
+- [Wii-like Cellphones Debut in Japan](https://allwomenstalk.com/wii-like-cellphones-debut-in-japan/)
+- [Affordable Mother's Day Gifts for Tech Savvy Moms](https://allwomenstalk.com/affordable-mothers-day-gifts-for-tech-savvy-moms/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Pokemon Go is Reportedly Helping People with Their Depression ..."
-description: "What is Pokemon Go?; Getting You out and about; Moving is a Good Treatment for Depression; Consider the Social Aspect; The App is Pretty Motivating"
+title: "Pokemon Go is Reportedly Helping People with Their Depression"
+description: "Pokemon Go may have just been released, but it is taking the world by storm."
 url: "https://apps.allwomenstalk.com/pokemon-go-is-reportedly-helping-people-with-their-depression/"
 category: "apps"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Pokemon Go is Reportedly Helping People with Their Depression ...
+# Pokemon Go is Reportedly Helping People with Their Depression
 
 Pokemon Go may have just been released, but it is taking the world by storm. Players everywhere are moving around trying to capture Pokemons and that spells some relief for people who suffer from depression. How can an app relieve such a complicated mental health condition, and can it help you too? Of course, the app should never replace any formal treatment, but it can’t hurt. Here’s what to know about Pokemon Go and depression.
 
@@ -42,18 +42,18 @@ Have you played Pokemon Go yet? How did it make you feel?
 
 ## Related Posts
 
-- [Healthy Ways 🤕 to Keep Exam Stress at Bay ⏬ ...](https://lifestyle.allwomenstalk.com/healthy-ways-to-deal-with-exam-stress/)
-- [Signals Your Body Sends when You're Stressed (and ...](https://health.allwomenstalk.com/signals-your-body-sends-when-youre-stressed-and-how-to-deal/)
 - [riche le stylo eye garde azure](https://apps.allwomenstalk.com/playing-pokemon-go-is-helping-people-with-mental-health-issues-feel-better/)
-- [24 Simple Ways to Incorporate Mindfulness into You...](https://health.allwomenstalk.com/simple-ways-to-incorporate-mindfulness-into-your-daily-life/)
-- [Ways to Unwind for People Stressed out by the Holi...](https://health.allwomenstalk.com/ways-to-unwind-for-people-stressed-out-by-the-holiday-season/)
+- [Signals Your Body Sends when You're Stressed (and How to Deal)](https://health.allwomenstalk.com/signals-your-body-sends-when-youre-stressed-and-how-to-deal/)
+- [Potential Causes (and Cures) for Moodiness](https://health.allwomenstalk.com/potential-causes-and-cures-for-moodiness/)
+- [Ways to Unwind for People Stressed out by the Holiday Season](https://health.allwomenstalk.com/ways-to-unwind-for-people-stressed-out-by-the-holiday-season/)
+- [24 Simple Ways to Incorporate Mindfulness into Your Daily Life](https://health.allwomenstalk.com/simple-ways-to-incorporate-mindfulness-into-your-daily-life/)
+- [Healthy Ways to Manage PMS when You're Spiraling out of Control](https://health.allwomenstalk.com/healthy-ways-to-manage-pms-when-youre-spiraling-out-of-control/)
+- [7 Very Helpful 🤗 Tips for Dealing with Depression](https://health.allwomenstalk.com/tips-for-dealing-with-depression/)
+- [5 Encouraging Ways to Cope with a Mental Breakdown](https://health.allwomenstalk.com/ways-to-cope-with-a-mental-breakdown/)
 - [loreal color riche le stylo infinite sky](https://inspiration.allwomenstalk.com/ways-to-overcome-anger-and-find-inner-peace/)
-- [7 Very Helpful 🤗 Tips for Dealing with Depression...](https://health.allwomenstalk.com/tips-for-dealing-with-depression/)
-- [5 Encouraging Ways to Cope with a Mental Breakdown...](https://health.allwomenstalk.com/ways-to-cope-with-a-mental-breakdown/)
-- [Healthy Ways to Manage PMS when You're Spiraling o...](https://health.allwomenstalk.com/healthy-ways-to-manage-pms-when-youre-spiraling-out-of-control/)
-- [Potential Causes (and Cures) for Moodiness ...](https://health.allwomenstalk.com/potential-causes-and-cures-for-moodiness/)
-- [The Most Effective Ways of Fighting Depression ...](https://vityle.com/the-most-effective-ways-of-fighting-depression/)
-- [7 Reasons Exercising outside Can Help Prevent Depr...](https://fitness.allwomenstalk.com/reasons-exercising-outside-can-help-prevent-depression/)
+- [Healthy Ways 🤕 to Keep Exam Stress at Bay ⏬](https://lifestyle.allwomenstalk.com/healthy-ways-to-deal-with-exam-stress/)
+- [The Most Effective Ways of Fighting Depression](https://vityle.com/the-most-effective-ways-of-fighting-depression/)
+- [7 Reasons Exercising outside Can Help Prevent Depression](https://fitness.allwomenstalk.com/reasons-exercising-outside-can-help-prevent-depression/)
 
 ## Site Information
 

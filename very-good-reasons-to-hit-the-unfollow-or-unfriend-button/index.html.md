@@ -1,12 +1,12 @@
 ---
-title: "Very Good Reasons to Hit the Unfollow or Unfriend Button ..."
-description: "They Are Booooooring!!!!; People That Pester You; You Get Sick of Their Social Media Profile Picture; They CyberSpace Talk Too Much"
+title: "Very Good Reasons to Hit the Unfollow or Unfriend Button"
+description: "After all the initial excitement of social media, I think many of us are waking up to the fact that as marvelous as it is, it has some downsides."
 url: "https://apps.allwomenstalk.com/very-good-reasons-to-hit-the-unfollow-or-unfriend-button/"
 category: "apps"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Very Good Reasons to Hit the Unfollow or Unfriend Button ...
+# Very Good Reasons to Hit the Unfollow or Unfriend Button
 
 After all the initial excitement of social media, I think many of us are waking up to the fact that as marvelous as it is, it has some downsides. One being that those people you thought were ace and friended or followed, are now just clogging up your channels. Don’t feel guilty about unfollowing them or unfriending them! It’s time to bite the bullet and here’s why: Rant follows!
 
@@ -48,17 +48,17 @@ So tell me. Are you too nice to Unfollow or unfriend or are you ruthless?
 ## Related Posts
 
 - [why mondays are the worst](https://funny.allwomenstalk.com/and-this-is-why-monday-is-the-worst-day-of-the-week/)
-- [relationship didn't work out meaning](https://love.allwomenstalk.com/low-key-reasons-why-your-relationship-didnt-work-out/)
 - [unemployed after college](https://money.allwomenstalk.com/reasons-its-okay-to-be-unemployed-after-graduation/)
-- [why do we choose to text instead of talk](https://lifestyle.allwomenstalk.com/this-is-why-you-should-talk-instead-of-text/)
-- [single at christmas](https://love.allwomenstalk.com/why-it-really-is-awesome-to-be-single-at-christmas/)
 - [no need boyfriend](https://love.allwomenstalk.com/reasons-you-dont-need-a-boyfriend-right-now/)
 - [smile if you are single](https://love.allwomenstalk.com/reasons-to-smile-when-youre-single/)
-- [why would a guy suddenly lose interest](https://love.allwomenstalk.com/reasons-why-he-suddenly-lost-interest/)
 - [is a rebound a good idea](https://love.allwomenstalk.com/these-are-the-reasons-not-to-have-a-rebound-relationship/)
+- [single at christmas](https://love.allwomenstalk.com/why-it-really-is-awesome-to-be-single-at-christmas/)
 - [reasons relationships end](https://love.allwomenstalk.com/the-top-reasons-why-relationships-come-to-an-end/)
-- [7 Reasons Why Celebrities Shouldn't Tweet ...](https://celebs.allwomenstalk.com/reasons-why-celebrities-shouldnt-tweet/)
-- [10 Reasons Why I Prefer Facebook over Myspace ...](https://allwomenstalk.com/10-reasons-why-i-prefer-facebook-over-myspace/)
+- [relationship didn't work out meaning](https://love.allwomenstalk.com/low-key-reasons-why-your-relationship-didnt-work-out/)
+- [why would a guy suddenly lose interest](https://love.allwomenstalk.com/reasons-why-he-suddenly-lost-interest/)
+- [why do we choose to text instead of talk](https://lifestyle.allwomenstalk.com/this-is-why-you-should-talk-instead-of-text/)
+- [7 Reasons Why Celebrities Shouldn't Tweet](https://celebs.allwomenstalk.com/reasons-why-celebrities-shouldnt-tweet/)
+- [10 Reasons Why I Prefer Facebook over Myspace](https://allwomenstalk.com/10-reasons-why-i-prefer-facebook-over-myspace/)
 
 ## Site Information
 

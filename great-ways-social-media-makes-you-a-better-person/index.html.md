@@ -1,12 +1,12 @@
 ---
-title: "Great Ways Social Media Makes You a Better Person ..."
-description: "It Saves Lives; Great Tool; Communication Skills; Makes You Social!; Connects You with People"
+title: "Great Ways Social Media Makes You a Better Person"
+description: "Let’s think about social media in a positive light by looking at the ways social media makes you a better person ."
 url: "https://apps.allwomenstalk.com/great-ways-social-media-makes-you-a-better-person/"
 category: "apps"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Great Ways Social Media Makes You a Better Person ...
+# Great Ways Social Media Makes You a Better Person
 
 Let’s think about social media in a positive light by looking at the **ways social media makes you a better person**. Ever since the rise in popular culture of various social media platforms like Facebook, Twitter, and Instagram, the majority of talk and headlines that you hear on the daily focus on all of the bad elements of such services Sure, there are certainly parts of the social media experience that are negative, things like online bullying and the risk of damage to self esteem if you constantly compare your own life to those of others online, but what is often forgotten in this bad press are the many good things that social media has brought to the party. Here are just a few of the many **ways that social media makes you a better person**.
 
@@ -32,18 +32,18 @@ The wide reach of social media means that it has the power to connect individual
 
 ## Related Posts
 
-- [types of people in a class](https://books.allwomenstalk.com/types-of-people-in-a-creative-writing-class/)
-- [authentic traits](https://inspiration.allwomenstalk.com/traits-of-authentic-people/)
-- [slow reader](https://books.allwomenstalk.com/why-it-sucks-to-be-a-slow-reader/)
-- [once the sea touches your soul](https://inspiration.allwomenstalk.com/that-ocean-of-your-soul/)
-- [10 life lessons from buddha](https://inspiration.allwomenstalk.com/lessons-we-can-learn-from-buddha-for-a-better-life/)
 - [erin hanson human](https://inspiration.allwomenstalk.com/when-sadness-finds-you-by-erin-hanson/)
-- [things to do alone in your 20s](https://lifestyle.allwomenstalk.com/things-you-should-do-alone-in-your-20s/)
-- [5 Stigmas That Are Gone or Disappearing ...](https://lifestyle.allwomenstalk.com/stigmas-that-are-gone-or-disappearing/)
-- [things you will regret later in life](https://lifestyle.allwomenstalk.com/things-youll-regret-in-your-30s/)
+- [types of people in a class](https://books.allwomenstalk.com/types-of-people-in-a-creative-writing-class/)
 - [when times are tough](https://inspiration.allwomenstalk.com/things-to-remember-when-times-are-tough/)
-- [10 Easy Ways to Be a Better Person ...](https://allwomenstalk.com/10-easy-ways-to-be-a-better-person/)
-- [7 Advantages of Being Positive ...](https://health.allwomenstalk.com/advantages-of-being-positive/)
+- [things to do alone in your 20s](https://lifestyle.allwomenstalk.com/things-you-should-do-alone-in-your-20s/)
+- [things you will regret later in life](https://lifestyle.allwomenstalk.com/things-youll-regret-in-your-30s/)
+- [authentic traits](https://inspiration.allwomenstalk.com/traits-of-authentic-people/)
+- [5 Stigmas That Are Gone or Disappearing](https://lifestyle.allwomenstalk.com/stigmas-that-are-gone-or-disappearing/)
+- [slow reader](https://books.allwomenstalk.com/why-it-sucks-to-be-a-slow-reader/)
+- [10 life lessons from buddha](https://inspiration.allwomenstalk.com/lessons-we-can-learn-from-buddha-for-a-better-life/)
+- [once the sea touches your soul](https://inspiration.allwomenstalk.com/that-ocean-of-your-soul/)
+- [10 Easy Ways to Be a Better Person](https://allwomenstalk.com/10-easy-ways-to-be-a-better-person/)
+- [7 Advantages of Being Positive](https://health.allwomenstalk.com/advantages-of-being-positive/)
 
 ## Site Information
 

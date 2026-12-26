@@ -1,12 +1,12 @@
 ---
-title: "5 Most Badass Female Video Game Characters ..."
-description: "Elizabeth Comstock – Bioshock Infinite; Ellie – the Last of Us; Elena Fisher – Uncharted Series; Clementine – the Walking Dead"
+title: "5 Most Badass Female Video Game Characters"
+description: "The most badass female video game characters will inspire you to be your best."
 url: "https://apps.allwomenstalk.com/most-badass-female-video-game-characters/"
 category: "apps"
-last_updated: "2026-12-21"
+last_updated: "2021-01-22"
 ---
 
-# 5 Most Badass Female Video Game Characters ...
+# 5 Most Badass Female Video Game Characters
 
 The **most badass female video game characters** will inspire you to be your best. What girl doesn’t love feeling represented and empowered through their favourite movies, TV shows or, in this case, video games? I know I do! This one goes out to all the girl gamers out there and the badass characters we love playing as, or interacting with, over and over again. Just know the list could go on, but these are my personal favorites and the **most badass female video game characters.**
 
@@ -43,17 +43,17 @@ Being an assassin is already badass enough, which you’ll know if you’re a fa
 ## Related Posts
 
 - [girl punk outfit](https://fashion.allwomenstalk.com/celebrity-punk-style-icons/)
-- [lucy sutcliffe and kaelyn](https://celebs.allwomenstalk.com/inspirational-lesbian-celebs/)
-- [girl from the office](https://movies.allwomenstalk.com/women-from-the-office-who-should-be-your-role-models/)
-- [stranger things females](https://movies.allwomenstalk.com/amazing-women-in-stranger-things/)
-- [common misconceptions about feminism](https://lifestyle.allwomenstalk.com/misconceptions-about-feminism/)
 - [important female scientists](https://celebs.allwomenstalk.com/famous-female-scientists/)
+- [lucy sutcliffe and kaelyn](https://celebs.allwomenstalk.com/inspirational-lesbian-celebs/)
+- [common misconceptions about feminism](https://lifestyle.allwomenstalk.com/misconceptions-about-feminism/)
 - [women comparison](https://inspiration.allwomenstalk.com/women-are-like-water/)
+- [girl from the office](https://movies.allwomenstalk.com/women-from-the-office-who-should-be-your-role-models/)
+- [disney character female](https://movies.allwomenstalk.com/weakest-female-disney-characters/)
 - [role models images](https://fitness.allwomenstalk.com/female-athletes-who-should-be-your-role-models/)
 - [famous female poems](https://music.allwomenstalk.com/female-artists-whose-music-is-pure-poetry/)
-- [disney character female](https://movies.allwomenstalk.com/weakest-female-disney-characters/)
-- [5 Best Video Games with Cool Guns ...](https://twilight.allwomenstalk.com/5-best-video-games-with-cool-guns/)
-- [7 Strong and Inspiring Female Characters from Movi...](https://movies.allwomenstalk.com/7-strong-and-inspiring-female-characters-from-movies/)
+- [stranger things females](https://movies.allwomenstalk.com/amazing-women-in-stranger-things/)
+- [5 Best Video Games with Cool Guns](https://twilight.allwomenstalk.com/5-best-video-games-with-cool-guns/)
+- [7 Strong and Inspiring Female Characters from Movies](https://movies.allwomenstalk.com/7-strong-and-inspiring-female-characters-from-movies/)
 
 ## Site Information
 

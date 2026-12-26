@@ -1,12 +1,12 @@
 ---
-title: "New Games for the Second Half of 2015 ..."
-description: "Until Dawn; Mad Max; Mighty No.9; Assassin’s Creed Syndicate; Star Wars: Battlefront"
+title: "New Games for the Second Half of 2015"
+description: "What has the second half of 2015 got in store for gamers? Which new games or new editions are due to hit the shelves soon?"
 url: "https://apps.allwomenstalk.com/new-games-for-the-second-half-of/"
 category: "apps"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# New Games for the Second Half of 2015 ...
+# New Games for the Second Half of 2015
 
 What has the second half of 2015 got in store for gamers? Which new games or new editions are due to hit the shelves soon? Here’s a small selection you can look forward to.
 
@@ -56,18 +56,18 @@ What upcoming games are you most looking forward to?
 
 ## Related Posts
 
-- [7 Future Technologies Captain Kirk Would Recommend...](https://lifestyle.allwomenstalk.com/future-technologies-captain-kirk-would-recommend-for-interstellar-travel/)
-- [The Safest First Cars to Buy if You Want to Get be...](https://teen.allwomenstalk.com/the-safest-first-cars-to-buy-if-you-want-to-get-behind-the-wheel/)
+- [7 Future Technologies Captain Kirk Would Recommend for Interstellar Travel](https://lifestyle.allwomenstalk.com/future-technologies-captain-kirk-would-recommend-for-interstellar-travel/)
+- [The Safest First Cars to Buy if You Want to Get behind the Wheel](https://teen.allwomenstalk.com/the-safest-first-cars-to-buy-if-you-want-to-get-behind-the-wheel/)
+- [9 Optical Illusions You'll Have to See to Believe](https://funny.allwomenstalk.com/optical-illusions-youll-have-to-see-to-believe/)
+- [Forget Postcards! These Tees Make Way Better Souvenirs](https://travel.allwomenstalk.com/forget-postcards-these-tees-make-way-better-souvenirs/)
 - [color le stylo smoky eye unforgettable lilac](https://makeup.allwomenstalk.com/you-wont-believe-all-the-things-you-can-use-powder-for/)
-- [Forget Postcards! These Tees Make Way Better Souve...](https://travel.allwomenstalk.com/forget-postcards-these-tees-make-way-better-souvenirs/)
-- [9 Optical Illusions You'll Have to See to Believe ...](https://funny.allwomenstalk.com/optical-illusions-youll-have-to-see-to-believe/)
-- [Buy These Products to Donate Money to Charity ...](https://money.allwomenstalk.com/buy-these-products-to-donate-money-to-charity/)
-- [The Stores with the Best Deals for Black Friday .....](https://fashion.allwomenstalk.com/the-stores-with-the-best-deals-for-black-friday/)
-- [Look at All of the Advancements Science Brought Us...](https://vityle.com/look-at-all-of-the-advancements-science-brought-us-in/)
-- [7 Stores to Shop if You Want to Find Amazing Deals...](https://fashion.allwomenstalk.com/shop-at-these-stores-that-give-great-deals/)
-- [9 Best-Ever Kickstarter Projects ...](https://lifestyle.allwomenstalk.com/best-ever-kickstarter-projects/)
-- [7 Awesome New Movies I Can't Wait to Come out ...](https://lifestyle.allwomenstalk.com/awesome-new-movies-i-cant-wait-to-come-out/)
-- [5 New Movies Coming out This Week ...](https://allwomenstalk.com/5-new-movies-coming-out-this-week/)
+- [9 Best-Ever Kickstarter Projects](https://lifestyle.allwomenstalk.com/best-ever-kickstarter-projects/)
+- [7 Stores to Shop if You Want to Find Amazing Deals](https://fashion.allwomenstalk.com/shop-at-these-stores-that-give-great-deals/)
+- [The Stores with the Best Deals for Black Friday](https://fashion.allwomenstalk.com/the-stores-with-the-best-deals-for-black-friday/)
+- [Buy These Products to Donate Money to Charity](https://money.allwomenstalk.com/buy-these-products-to-donate-money-to-charity/)
+- [Look at All of the Advancements Science Brought Us in 2015](https://vityle.com/look-at-all-of-the-advancements-science-brought-us-in/)
+- [7 Awesome New Movies I Can't Wait to Come out](https://lifestyle.allwomenstalk.com/awesome-new-movies-i-cant-wait-to-come-out/)
+- [5 New Movies Coming out This Week](https://allwomenstalk.com/5-new-movies-coming-out-this-week/)
 
 ## Site Information
 

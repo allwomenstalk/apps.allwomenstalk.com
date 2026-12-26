@@ -1,12 +1,12 @@
 ---
-title: "Smart Ways to Handle Social Media Negativity ..."
-description: "Don’t Feed Trolls; Supportive Community; Provide Facts; Kill Them with Kindness; Report It"
+title: "Smart Ways to Handle Social Media Negativity"
+description: "It’s quite sad that we need ways to handle social media negativity ."
 url: "https://apps.allwomenstalk.com/smart-ways-to-handle-social-media-negativity/"
 category: "apps"
-last_updated: "2026-12-21"
+last_updated: "2018-03-29"
 ---
 
-# Smart Ways to Handle Social Media Negativity ...
+# Smart Ways to Handle Social Media Negativity
 
 It’s quite sad that we need **ways to handle social media negativity**. The rise in popularity and prominence of all the different social media platforms we have available to us had lead to a great number of positive things. People can now more easily connect with others who share the same interests, you can keep in touch with friends and family in more effective ways, and the process of breaking news is something that spreads much more rapidly and efficiently nowadays. However, there’s no denying that there are definitely some negative sides to the social media age. From online bullying to judgement from strangers to an overall feeling of detachment from reality, there is a long list of flaws. Here are some **smart ways to handle social media negativity**.
 
@@ -32,18 +32,18 @@ If the abuse or harassment you are receiving is getting towards crossing that li
 
 ## Related Posts
 
-- [Respectful Ways to Get out of a Date Gracefully .....](https://love.allwomenstalk.com/ways-to-get-out-of-a-date-gracefully/)
-- [Crucial Tips for Dealing with Workplace Bullying ....](https://lifestyle.allwomenstalk.com/tips-to-deal-with-bullying-in-the-workplace/)
-- [girl being left out](https://inspiration.allwomenstalk.com/video-guide-on-how-to-respond-to-being-left-out/)
-- [How to Fight over Text without Breaking up ...](https://love.allwomenstalk.com/how-to-fight-over-text-without-breaking-up/)
+- [Crucial Tips for Dealing with Workplace Bullying](https://lifestyle.allwomenstalk.com/tips-to-deal-with-bullying-in-the-workplace/)
+- [How to Fight over Text without Breaking up](https://love.allwomenstalk.com/how-to-fight-over-text-without-breaking-up/)
+- [How to Deal with Sexual Assault or Abuse](https://health.allwomenstalk.com/how-to-deal-with-sexual-assault/)
+- [8 Perfect Ways to Deal with Rejection](https://inspiration.allwomenstalk.com/ways-to-deal-with-rejection-2/)
+- [Exceptional Steps to Take to Earn Respect](https://inspiration.allwomenstalk.com/steps-to-earn-respect/)
 - [how to say no without hurting someone feelings](https://inspiration.allwomenstalk.com/ways-to-say-no-without-hurting-anyones-feelings/)
-- [How to Deal with Sexual Assault or Abuse ...](https://health.allwomenstalk.com/how-to-deal-with-sexual-assault/)
-- [Exceptional Steps to Take to Earn Respect ...](https://inspiration.allwomenstalk.com/steps-to-earn-respect/)
-- [Top 5 🤚 Ways to Help Someone Who Has Suffered a L...](https://lifestyle.allwomenstalk.com/ways-to-help-someone-who-has-suffered-a-loss/)
-- [8 Perfect Ways to Deal with Rejection ...](https://inspiration.allwomenstalk.com/ways-to-deal-with-rejection-2/)
-- [How to Recognize the Negative People in Your Life ...](https://inspiration.allwomenstalk.com/how-to-recognize-the-negative-people-in-your-life/)
-- [10 Ways to Keep a Positive Attitude ...](https://allwomenstalk.com/10-ways-to-keep-a-positive-attitude/)
-- [9 Ways to Be More Positive ...](https://allwomenstalk.com/ways-to-be-more-positive/)
+- [Respectful Ways to Get out of a Date Gracefully](https://love.allwomenstalk.com/ways-to-get-out-of-a-date-gracefully/)
+- [Top 5 🤚 Ways to Help Someone Who Has Suffered a Loss](https://lifestyle.allwomenstalk.com/ways-to-help-someone-who-has-suffered-a-loss/)
+- [How to Recognize the Negative People in Your Life](https://inspiration.allwomenstalk.com/how-to-recognize-the-negative-people-in-your-life/)
+- [girl being left out](https://inspiration.allwomenstalk.com/video-guide-on-how-to-respond-to-being-left-out/)
+- [10 Ways to Keep a Positive Attitude](https://allwomenstalk.com/10-ways-to-keep-a-positive-attitude/)
+- [9 Ways to Be More Positive](https://allwomenstalk.com/ways-to-be-more-positive/)
 
 ## Site Information
 

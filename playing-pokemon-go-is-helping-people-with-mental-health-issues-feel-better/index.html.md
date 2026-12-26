@@ -1,12 +1,12 @@
 ---
-title: "Playing Pokemon Go is Helping People with Mental Health Issues Feel Better ..."
-description: "What is Pokemon Go?; The Perks for People with Anxiety; When Depression is the Issue; It Spurs Motivation; The App Could Boost Endorphins"
+title: "Playing Pokemon Go is Helping People with Mental Health Issues Feel Better"
+description: "Who would have imagined that a gaming app could help people manage their mental health issues?"
 url: "https://apps.allwomenstalk.com/playing-pokemon-go-is-helping-people-with-mental-health-issues-feel-better/"
 category: "apps"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Playing Pokemon Go is Helping People with Mental Health Issues Feel Better ...
+# Playing Pokemon Go is Helping People with Mental Health Issues Feel Better
 
 Who would have imagined that a gaming app could help people manage their mental health issues? Pokemon Go was recently released and it appears to be doing just that. If you have a smartphone, the app can be yours really easily and may even help you feel better. Of course, playing the app should never replace any traditional treatment plans you’ve worked out with your doctor. However, it couldn’t hurt to have a little fun with Pokemon Go and see if it helps you.
 
@@ -42,17 +42,17 @@ Have you played Pokemon Go? What is your experience with it?
 
 ## Related Posts
 
-- [7 Very Helpful 🤗 Tips for Dealing with Depression...](https://health.allwomenstalk.com/tips-for-dealing-with-depression/)
-- [Signals Your Body Sends when You're Stressed (and ...](https://health.allwomenstalk.com/signals-your-body-sends-when-youre-stressed-and-how-to-deal/)
-- [revisar gif](https://lifestyle.allwomenstalk.com/ways-to-kill-your-to-do-list/)
+- [Signals Your Body Sends when You're Stressed (and How to Deal)](https://health.allwomenstalk.com/signals-your-body-sends-when-youre-stressed-and-how-to-deal/)
+- [Potential Causes (and Cures) for Moodiness](https://health.allwomenstalk.com/potential-causes-and-cures-for-moodiness/)
+- [Ways to Unwind for People Stressed out by the Holiday Season](https://health.allwomenstalk.com/ways-to-unwind-for-people-stressed-out-by-the-holiday-season/)
+- [24 Simple Ways to Incorporate Mindfulness into Your Daily Life](https://health.allwomenstalk.com/simple-ways-to-incorporate-mindfulness-into-your-daily-life/)
+- [Healthy Ways to Manage PMS when You're Spiraling out of Control](https://health.allwomenstalk.com/healthy-ways-to-manage-pms-when-youre-spiraling-out-of-control/)
+- [7 Very Helpful 🤗 Tips for Dealing with Depression](https://health.allwomenstalk.com/tips-for-dealing-with-depression/)
+- [5 Encouraging Ways to Cope with a Mental Breakdown](https://health.allwomenstalk.com/ways-to-cope-with-a-mental-breakdown/)
 - [loreal color riche le stylo infinite sky](https://inspiration.allwomenstalk.com/ways-to-overcome-anger-and-find-inner-peace/)
-- [5 Encouraging Ways to Cope with a Mental Breakdown...](https://health.allwomenstalk.com/ways-to-cope-with-a-mental-breakdown/)
-- [Potential Causes (and Cures) for Moodiness ...](https://health.allwomenstalk.com/potential-causes-and-cures-for-moodiness/)
-- [Healthy Ways 🤕 to Keep Exam Stress at Bay ⏬ ...](https://lifestyle.allwomenstalk.com/healthy-ways-to-deal-with-exam-stress/)
-- [Healthy Ways to Manage PMS when You're Spiraling o...](https://health.allwomenstalk.com/healthy-ways-to-manage-pms-when-youre-spiraling-out-of-control/)
-- [24 Simple Ways to Incorporate Mindfulness into You...](https://health.allwomenstalk.com/simple-ways-to-incorporate-mindfulness-into-your-daily-life/)
-- [Ways to Unwind for People Stressed out by the Holi...](https://health.allwomenstalk.com/ways-to-unwind-for-people-stressed-out-by-the-holiday-season/)
-- [Get Fit Playing VR Video Games ...](https://allwomenstalk.com/get-fit-playing-vr-video-games/)
+- [Healthy Ways 🤕 to Keep Exam Stress at Bay ⏬](https://lifestyle.allwomenstalk.com/healthy-ways-to-deal-with-exam-stress/)
+- [revisar gif](https://lifestyle.allwomenstalk.com/ways-to-kill-your-to-do-list/)
+- [Get Fit Playing VR Video Games](https://allwomenstalk.com/get-fit-playing-vr-video-games/)
 - [Can Video Games Actually Help You Get Fit?](https://allwomenstalk.com/can-video-games-actually-help-you-get-fit/)
 
 ## Site Information

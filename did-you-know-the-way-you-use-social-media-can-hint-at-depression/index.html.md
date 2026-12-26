@@ -1,9 +1,9 @@
 ---
 title: "Did You Know the Way You Use Social Media Can Hint at Depression ?"
-description: "FOMO; Addicted to Social Media; Over-reactions; Solo Game"
+description: "We read so many things about how social media affects us and it is so difficult to know what is true, what is relevant, and what is just scaremongering…"
 url: "https://apps.allwomenstalk.com/did-you-know-the-way-you-use-social-media-can-hint-at-depression/"
 category: "apps"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
 # Did You Know the Way You Use Social Media Can Hint at Depression ?
@@ -34,18 +34,18 @@ Of course, these signs in themselves do not mean you have depression but you sho
 
 ## Related Posts
 
-- [What is Consent ?](https://love.allwomenstalk.com/what-is-consent/)
 - [Do You 🤔 Wash Your Sunglasses ?](https://skincare.allwomenstalk.com/do-you-wash-your-sunglasses/)
-- [Should You 🤔 Have Sex on the First Date ?](https://love.allwomenstalk.com/should-you-have-sex-on-the-first-date/)
-- [Did You Know 🤔 There Are 5 Different Types of Bod...](https://weightloss.allwomenstalk.com/did-you-know-there-are-different-types-of-body-fat/)
+- [What is Consent ?](https://love.allwomenstalk.com/what-is-consent/)
+- [Did You Know 🤔 There Are 5 Different Types of Body Fat ?](https://weightloss.allwomenstalk.com/did-you-know-there-are-different-types-of-body-fat/)
 - [How Long ⏳ Should I 🤔 Boil an Egg 🥚?](https://food.allwomenstalk.com/how-long-should-i-boil-an-egg/)
-- [Should You 🤔 Drop a Class or Stick It out ?](https://lifestyle.allwomenstalk.com/should-you-drop-a-class-or-stick-it-out/)
-- [Should We Chase Happiness or Balance ?](https://inspiration.allwomenstalk.com/should-we-chase-happiness-or-balance/)
 - [Do 🤔 CEOs Make Too Much Money ?](https://money.allwomenstalk.com/do-ceos-make-too-much-money/)
 - [Does Attractiveness of Women Who Cuss Go down ?](https://inspiration.allwomenstalk.com/does-attractiveness-of-women-who-cuss-go-down/)
+- [Should You 🤔 Drop a Class or Stick It out ?](https://lifestyle.allwomenstalk.com/should-you-drop-a-class-or-stick-it-out/)
 - [Are You 🤔 Ready for Real Love ?](https://love.allwomenstalk.com/are-you-ready-for-real-love/)
-- [What Your Eyes Can Tell about You ...](https://allwomenstalk.com/what-your-eyes-can-tell-about-you/)
-- [Game-Changing Dating Tips for Girls with Depressio...](https://love.allwomenstalk.com/things-you-need-to-know-about-dating-with-depression/)
+- [Should We Chase Happiness or Balance ?](https://inspiration.allwomenstalk.com/should-we-chase-happiness-or-balance/)
+- [Should You 🤔 Have Sex on the First Date ?](https://love.allwomenstalk.com/should-you-have-sex-on-the-first-date/)
+- [What Your Eyes Can Tell about You](https://allwomenstalk.com/what-your-eyes-can-tell-about-you/)
+- [Game-Changing Dating Tips for Girls with Depression](https://love.allwomenstalk.com/things-you-need-to-know-about-dating-with-depression/)
 
 ## Site Information
 

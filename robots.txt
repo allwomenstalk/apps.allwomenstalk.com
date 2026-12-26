@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://apps.allwomenstalk.com/sitemap.xml

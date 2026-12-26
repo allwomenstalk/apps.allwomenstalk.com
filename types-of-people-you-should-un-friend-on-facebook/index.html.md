@@ -1,12 +1,12 @@
 ---
-title: "7 Types of People You Should Un-Friend on Facebook ..."
-description: "The Nosy Friend; The Always Offended Friend; The Drama Queen; The TMI Friend; The Screams for Attention Friend"
+title: "7 Types of People You Should Un-Friend on Facebook"
+description: "Let’s be real. Not everyone you friend on Facebook is actually your friend."
 url: "https://apps.allwomenstalk.com/types-of-people-you-should-un-friend-on-facebook/"
 category: "apps"
-last_updated: "2026-12-21"
+last_updated: "2024-08-01"
 ---
 
-# 7 Types of People You Should Un\-Friend on Facebook ...
+# 7 Types of People You Should Un\-Friend on Facebook
 
 Let’s be real. Not everyone you friend on Facebook is actually your friend. It’s more of a collection of true friends, family, and acquaintances from near and far. And the truth is that you don’t click with every single one of them, right? And while each of us can tolerate different amounts of annoying people and it’s a completely personal choice, these’re the top people that you should consider un-friending on Facebook.
 
@@ -42,18 +42,18 @@ Do you have any of these types of friends on Facebook? Which of these are your p
 
 ## Related Posts
 
+- [don't let him in](https://love.allwomenstalk.com/dont-let-him-in-your-pants-if-he-does-these-things/)
+- [awkward first date](https://love.allwomenstalk.com/awkward-first-date-moments-you-hope-to-avoid/)
+- [riche stylo amour](https://love.allwomenstalk.com/dont-mistake-these-things-for-love/)
 - [shouldbesociallyacceptable](https://lifestyle.allwomenstalk.com/things-that-should-be-socially-acceptable/)
 - [fremenies](https://inspiration.allwomenstalk.com/things-women-should-never-apologize-for/)
-- [if couples were 100% honest](https://love.allwomenstalk.com/times-you-shouldnt-be-100-honest-with-him/)
-- [taking naps with contacts](https://lifestyle.allwomenstalk.com/never-do-these-things-while-wearing-contacts/)
-- [riche stylo amour](https://love.allwomenstalk.com/dont-mistake-these-things-for-love/)
-- [awkward first date](https://love.allwomenstalk.com/awkward-first-date-moments-you-hope-to-avoid/)
-- [7 Things You Should Never Ever do before Sex ...](https://love.allwomenstalk.com/things-you-should-never-ever-do-before-sex/)
-- [worst first date spots](https://love.allwomenstalk.com/the-absolute-worst-places-for-a-first-date/)
-- [don't let him in](https://love.allwomenstalk.com/dont-let-him-in-your-pants-if-he-does-these-things/)
 - [things to consider cheating](https://love.allwomenstalk.com/these-things-arent-actually-considered-cheating/)
-- [7 Fun Reasons to Get Facebook ...](https://allwomenstalk.com/7-fun-reasons-to-get-facebook/)
-- [Friendship 101: 7 Things to Avoid ...](https://allwomenstalk.com/friendship-101-7-things-to-avoid/)
+- [worst first date spots](https://love.allwomenstalk.com/the-absolute-worst-places-for-a-first-date/)
+- [7 Things You Should Never Ever do before Sex](https://love.allwomenstalk.com/things-you-should-never-ever-do-before-sex/)
+- [taking naps with contacts](https://lifestyle.allwomenstalk.com/never-do-these-things-while-wearing-contacts/)
+- [if couples were 100% honest](https://love.allwomenstalk.com/times-you-shouldnt-be-100-honest-with-him/)
+- [7 Fun Reasons to Get Facebook](https://allwomenstalk.com/7-fun-reasons-to-get-facebook/)
+- [Friendship 101: 7 Things to Avoid](https://allwomenstalk.com/friendship-101-7-things-to-avoid/)
 
 ## Site Information
 

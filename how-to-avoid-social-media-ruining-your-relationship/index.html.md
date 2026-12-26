@@ -1,12 +1,12 @@
 ---
-title: "How to Avoid Social Media Ruining Your Relationship ..."
-description: "Never Post What is Better Said Verbally; Don’t Use It to Play “Eye Spy”; Don’t Use It to Compare Your Relationship"
+title: "How to Avoid Social Media Ruining Your Relationship"
+description: "Social media has really improved our way to communicate with friends and family that do not live close by, but you've got to know how to avoid social…"
 url: "https://apps.allwomenstalk.com/how-to-avoid-social-media-ruining-your-relationship/"
 category: "apps"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# How to Avoid Social Media Ruining Your Relationship ...
+# How to Avoid Social Media Ruining Your Relationship
 
 Social media has really improved our way to communicate with friends and family that do not live close by, but you've got to know **how to avoid social media ruining your relationship**. I remember when I was little, my Yia-Yia (grandma in Greek) would schedule calls to her family members in Greece just a couple times a year because the cost to talk to someone internationally was just too high to do that regularly. To communicate in between calls, I would sit and write her letters in Greek, which took hours to do and then weeks to get to the recipient via snail mail.
 
@@ -30,18 +30,18 @@ Simply stated, social media is just that. It’s an online social place so you c
 
 ## Related Posts
 
-- [wallpaper for love vastu](https://love.allwomenstalk.com/vastu-tips-for-improving-your-love-life/)
-- [interrational dating](https://love.allwomenstalk.com/love-is-blind-2/)
-- [unhealthy behaviors in a relationship](https://love.allwomenstalk.com/behaviors-that-are-unhealthy-in-a-relationship/)
-- [single mom dating single dad advice](https://love.allwomenstalk.com/dating-tips-for-single-moms-3/)
-- [dating mistake](https://love.allwomenstalk.com/the-number-one-dating-mistake-women-make/)
-- [too choosy](https://love.allwomenstalk.com/what-happens-when-youre-too-choosy-when-dating/)
-- [judgement in relationships](https://love.allwomenstalk.com/how-judgment-can-affect-your-relationship/)
-- [bad habits in relationships](https://love.allwomenstalk.com/bad-relationship-habits-to-avoid/)
-- [emitaz height](https://love.allwomenstalk.com/how-dating-is-like-window-shopping/)
 - [what to look for in a relationship with a girl](https://love.allwomenstalk.com/things-to-look-forward-to-in-a-new-relationship/)
-- [How to Have a Better Relationship ...](https://allwomenstalk.com/how-to-have-a-better-relationship/)
-- [8 Love Tips for Facebook when in a Relationship .....](https://love.allwomenstalk.com/love-tips-for-facebook-when-in-a-relationship/)
+- [emitaz height](https://love.allwomenstalk.com/how-dating-is-like-window-shopping/)
+- [unhealthy behaviors in a relationship](https://love.allwomenstalk.com/behaviors-that-are-unhealthy-in-a-relationship/)
+- [judgement in relationships](https://love.allwomenstalk.com/how-judgment-can-affect-your-relationship/)
+- [too choosy](https://love.allwomenstalk.com/what-happens-when-youre-too-choosy-when-dating/)
+- [bad habits in relationships](https://love.allwomenstalk.com/bad-relationship-habits-to-avoid/)
+- [interrational dating](https://love.allwomenstalk.com/love-is-blind-2/)
+- [wallpaper for love vastu](https://love.allwomenstalk.com/vastu-tips-for-improving-your-love-life/)
+- [dating mistake](https://love.allwomenstalk.com/the-number-one-dating-mistake-women-make/)
+- [single mom dating single dad advice](https://love.allwomenstalk.com/dating-tips-for-single-moms-3/)
+- [How to Have a Better Relationship](https://allwomenstalk.com/how-to-have-a-better-relationship/)
+- [8 Love Tips for Facebook when in a Relationship](https://love.allwomenstalk.com/love-tips-for-facebook-when-in-a-relationship/)
 
 ## Site Information
 

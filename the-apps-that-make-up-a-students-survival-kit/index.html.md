@@ -1,12 +1,12 @@
 ---
-title: "The Apps Every Student Needs in Their School Survival Kit ..."
-description: "Microsoft Word; OneDrive; Groupon; Accuweather; 8Tracks"
+title: "The Apps Every Student Needs in Their School Survival Kit"
+description: "For help with your studies and just getting to grip with life as a student, there are thousands of apps."
 url: "https://apps.allwomenstalk.com/the-apps-that-make-up-a-students-survival-kit/"
 category: "apps"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# The Apps Every Student Needs in Their School Survival Kit ...
+# The Apps Every Student Needs in Their School Survival Kit
 
 For help with your studies and just getting to grip with life as a student, there are thousands of apps. They help you get organized, aid your work, keep track of your money and also keep you informed and entertained. Every student is obviously different and will want a unique selection of apps, but here’s my selection:
 
@@ -174,15 +174,15 @@ Download at: itunes.apple.com_
 - [icebreaker questions for relationships](https://apps.allwomenstalk.com/apps-for-couples-who-want-to-have-a-stronger-bond/)
 - [job search apps](https://apps.allwomenstalk.com/best-apps-for-girls-looking-for-a-job/)
 - [apps girls need](https://apps.allwomenstalk.com/apps-that-make-city-living-so-much-easier/)
-- [good makeup apps](https://apps.allwomenstalk.com/addicting-apps-for-girls-who-love-makeup/)
-- [all things feminine app](https://apps.allwomenstalk.com/awesome-apps-for-women-supporting-feminism/)
 - [best fashion shopping apps](https://apps.allwomenstalk.com/here-are-the-best-fashion-apps-for-your-phone/)
-- [apps that pay you to download them](https://apps.allwomenstalk.com/genius-apps-thatll-increase-any-girls-bank-account/)
 - [best dating apps for 20 somethings](https://apps.allwomenstalk.com/the-lifestyle-apps-every-something-needs/)
-- [app of love](https://apps.allwomenstalk.com/the-hottest-love-apps-you-need-in-your-phone/)
+- [apps that pay you to download them](https://apps.allwomenstalk.com/genius-apps-thatll-increase-any-girls-bank-account/)
 - [looking for love dating apps](https://apps.allwomenstalk.com/dating-apps-to-help-you-find-love/)
-- [9 Useful Tips for the College Student ...](https://allwomenstalk.com/9-useful-tips-for-the-college-student/)
-- [8 Ways to Get Ready for Back-to-school ...](https://parenting.allwomenstalk.com/ways-to-get-ready-for-back-to-school/)
+- [good makeup apps](https://apps.allwomenstalk.com/addicting-apps-for-girls-who-love-makeup/)
+- [app of love](https://apps.allwomenstalk.com/the-hottest-love-apps-you-need-in-your-phone/)
+- [all things feminine app](https://apps.allwomenstalk.com/awesome-apps-for-women-supporting-feminism/)
+- [9 Useful Tips for the College Student](https://allwomenstalk.com/9-useful-tips-for-the-college-student/)
+- [8 Ways to Get Ready for Back-to-school](https://parenting.allwomenstalk.com/ways-to-get-ready-for-back-to-school/)
 
 ## Site Information
 

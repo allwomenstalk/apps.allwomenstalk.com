@@ -1,12 +1,12 @@
 ---
-title: "7 Drinking Apps for the Holiday Season ..."
-description: "Mixology; Liquor Run Mobile; Untappd; RateBeer; Drinkspiration"
+title: "7 Drinking Apps for the Holiday Season"
+description: "Holiday season is looming and along with the celebrations and festivities comes a lot of alcohol and this got me to thinking about drinking apps."
 url: "https://apps.allwomenstalk.com/drinking-apps-for-the-holiday-season/"
 category: "apps"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# 7 Drinking Apps for the Holiday Season ...
+# 7 Drinking Apps for the Holiday Season
 
 Holiday season is looming and along with the celebrations and festivities comes a lot of alcohol and this got me to thinking about drinking apps. In my misspent youth, alcohol was quite a feature and I dread to think of the damage I did to my poor liver. I also know that binge drinking is a major issue in my homeland (UK) and I was kinda thinking that if you make more of an event of drinking, it might prevent some of this culture of throwing as much cheap booze down your neck as you can before you end up in the gutter up chucking or even worse, like so many do, in A&E. If it is possible to promote sensible consumption through drinking apps, I’m all for it. Drinking apps can help you find pleasure in alcohol without needing to binge. They can help you plan a great party, and they can help you enjoy different drinks you may have never previously considered.
 
@@ -70,18 +70,18 @@ I hope you find some usefulness in these drinking apps and they help the holiday
 
 ## Related Posts
 
-- [download shazam app](https://apps.allwomenstalk.com/free-music-apps-to-download-immediately/)
-- [green apps](https://apps.allwomenstalk.com/best-green-apps-to-help-you-do-your-bit/)
-- [apps every girl should have android](https://apps.allwomenstalk.com/amazing-apps-every-girl-needs-to-have/)
-- [photography apps for beginners](https://apps.allwomenstalk.com/must-have-photography-apps-for-beginners/)
-- [cnn best news apps for android](https://apps.allwomenstalk.com/news-apps-to-keep-you-informed-on-the-go/)
-- [apps for christmas](https://apps.allwomenstalk.com/festive-iphone-christmas-apps-that-your-holiday-season-is-incomplete-without/)
-- [new yorker app android](https://apps.allwomenstalk.com/apps-every-new-yorker-should-have/)
 - [what is rita 7309 contact app waccess.org](https://apps.allwomenstalk.com/fantastic-apps-to-start-your-day-on-the-right-note/)
 - [fight tracker](https://apps.allwomenstalk.com/amazing-apps-to-help-your-marriage/)
 - [tea lover скачать](https://apps.allwomenstalk.com/apps-for-tea-lovers-to-download-right-now/)
-- [7 Fun Drinking Games for Any Party ...](https://allwomenstalk.com/7-fun-drinking-games-for-any-party/)
-- [7 Fun Holiday Games ...](https://allwomenstalk.com/7-fun-holiday-games/)
+- [cnn best news apps for android](https://apps.allwomenstalk.com/news-apps-to-keep-you-informed-on-the-go/)
+- [apps for christmas](https://apps.allwomenstalk.com/festive-iphone-christmas-apps-that-your-holiday-season-is-incomplete-without/)
+- [download shazam app](https://apps.allwomenstalk.com/free-music-apps-to-download-immediately/)
+- [green apps](https://apps.allwomenstalk.com/best-green-apps-to-help-you-do-your-bit/)
+- [apps every girl should have android](https://apps.allwomenstalk.com/amazing-apps-every-girl-needs-to-have/)
+- [new yorker app android](https://apps.allwomenstalk.com/apps-every-new-yorker-should-have/)
+- [photography apps for beginners](https://apps.allwomenstalk.com/must-have-photography-apps-for-beginners/)
+- [7 Fun Drinking Games for Any Party](https://allwomenstalk.com/7-fun-drinking-games-for-any-party/)
+- [7 Fun Holiday Games](https://allwomenstalk.com/7-fun-holiday-games/)
 
 ## Site Information
 
