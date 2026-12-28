@@ -3,7 +3,7 @@ title: "Facebook Hacks to Make the Site Fun Again"
 description: "Facebook used to be the most popular website in the world. Even though it's still immensely popular, it doesn't mean that we actually like using the site."
 url: "https://apps.allwomenstalk.com/facebook-hacks-to-make-the-site-fun-again/"
 category: "apps"
-last_updated: "2023-12-27"
+last_updated: "2026-12-28"
 ---
 
 # Facebook Hacks to Make the Site Fun Again
@@ -18,12 +18,14 @@ Don't you hate when you log onto Facebook and see an unflattering photo of yours
 
 ## 2. Stop Seeing Your Annoying Friend's Posts
 
-[https://media.giphy.com/media/d6WWh3Em7kWHu/giphy.gif](https://media.giphy.com/media/d6WWh3Em7kWHu/giphy.gif)
+![Stop Seeing Your Annoying Friend's Posts](https://media.giphy.com/media/d6WWh3Em7kWHu/giphy.gif)
+
 If you can't stand looking at certain people's statuses, but don't actually want to unfriend them, you can unfollow them instead. Just go to their page and click "unfollow." That way, their posts won't pop up on your timeline, but you'll still be able to stalk their page whenever you'd like. Plus, they'll have no idea that you think they're ridiculously annoying.
 
 ## 3. Block Annoying People from Talking to You
 
-[https://media.giphy.com/media/yoJC2mjRLdBIfZzKwM/giphy.gif](https://media.giphy.com/media/yoJC2mjRLdBIfZzKwM/giphy.gif)
+![Block Annoying People from Talking to You](https://media.giphy.com/media/yoJC2mjRLdBIfZzKwM/giphy.gif)
+
 If you want to keep your Facebook chat on, so that your crush can message you, but don't want a certain someone to message you, go to "advanced settings" in chat. That way, you can stop certain people from talking to you.
 
 ## 4. Talk to Your Friends for Free
