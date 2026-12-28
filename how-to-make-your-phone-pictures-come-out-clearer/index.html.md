@@ -3,7 +3,7 @@ title: "How to Make Your Phone Pictures Come out Clearer"
 description: "Before you can post anything to Instagram, you'll need to take some good photos. In order to do that, you should know a bit about how your iPhone works."
 url: "https://apps.allwomenstalk.com/how-to-make-your-phone-pictures-come-out-clearer/"
 category: "apps"
-last_updated: "2022-07-30"
+last_updated: "2026-12-28"
 ---
 
 # How to Make Your Phone Pictures Come out Clearer
@@ -12,12 +12,14 @@ Before you can post anything to Instagram, you'll need to take some good photos.
 
 ## 1. Use the "box" Function
 
-[https://media.giphy.com/media/iccmKvtzsmEc8/giphy.gif](https://media.giphy.com/media/iccmKvtzsmEc8/giphy.gif)
+![Use the "box" Function](https://media.giphy.com/media/iccmKvtzsmEc8/giphy.gif)
+
 If you have an iPhone, you'll be able to choose between taking a picture that fills your entire phone screen and taking a smaller picture in a box. That box option exists for a reason. When you use it, your pictures should end up coming out clearer. So the next time you stop in front of the mirror to take a selfie, try using the two different functions to see which one you prefer.
 
 ## 2. Use the Rear Facing Camera
 
-[https://media.giphy.com/media/1021DUGV8hW2qI/giphy.gif](https://media.giphy.com/media/1021DUGV8hW2qI/giphy.gif)
+![Use the Rear Facing Camera](https://media.giphy.com/media/1021DUGV8hW2qI/giphy.gif)
+
 The front facing camera exists for a reason. It makes it ten times easier to take selfies, since it allows you to see yourself. However, the rear facing camera is actually capable of taking better pictures. That means that you should try using it whenever you can.
 
 ## 3. Clean off the Lens
@@ -40,12 +42,14 @@ Even though zooming in can be helpful, it'll make the picture come out blurry. T
 
 ## 6. Adjust Brightness or Use a Filter
 
-[https://media.giphy.com/media/3o85xAGsWJ4MGJRoE8/giphy.gif](https://media.giphy.com/media/3o85xAGsWJ4MGJRoE8/giphy.gif)
+![Adjust Brightness or Use a Filter](https://media.giphy.com/media/3o85xAGsWJ4MGJRoE8/giphy.gif)
+
 Even before you upload a photo to Instagram, your iPhone has special options for you to use. You can actually add a filter to your photos before or after you take them. You can also adjust the brightness of your original photo. That means that there are plenty of ways for you to alter the way that your photos look without even downloading additional photoshop apps.
 
 ## 7. Use (or Don't Use) Flash
 
-[https://media.giphy.com/media/lLzUhQCrMFqfu/giphy.gif](https://media.giphy.com/media/lLzUhQCrMFqfu/giphy.gif)
+![Use (or Don't Use) Flash](https://media.giphy.com/media/lLzUhQCrMFqfu/giphy.gif)
+
 Most of us have a preference. We either use flash 24/7 or we never use it. However, it's useful in different situations. That's why you should always try taking your photos with flash and without flash. Then, once both of the pictures are taken, you can decide which one looks better.
 
 If you're going to be snapping photos, you should make sure to do it right. If you follow these tips, then your Instagram will look better than ever before! What other tips do you have for making your phone pictures come out clearer?
